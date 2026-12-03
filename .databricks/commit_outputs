@@ -15,3 +15,5 @@
 # **
  
 notebooks/00_configuracion.ipynb
+notebooks/01_extraccion_bronze.ipynb
+notebooks/00_config.ipynb
